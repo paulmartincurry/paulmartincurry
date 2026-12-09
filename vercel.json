@@ -1,9 +1,32 @@
 {
   "redirects": [
-    { "source": "/artchive", "destination": "/artchive/", "permanent": true }
+    {
+      "source": "/artchive",
+      "destination": "/artchive/",
+      "permanent": true
+    },
+    {
+      "source": "/pocketpoets",
+      "destination": "/pocketpoets/",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/artchive/", "destination": "https://paulmartincurry.github.io/artchive/" },
-    { "source": "/artchive/:path*", "destination": "https://paulmartincurry.github.io/artchive/:path*" }
+    {
+      "source": "/artchive/",
+      "destination": "https://paulmartincurry.github.io/artchive/"
+    },
+    {
+      "source": "/artchive/:path*",
+      "destination": "https://paulmartincurry.github.io/artchive/:path*"
+    },
+    {
+      "source": "/pocketpoets/",
+      "destination": "https://pocketpoets.vercel.app/"
+    },
+    {
+      "source": "/pocketpoets/:path*",
+      "destination": "https://pocketpoets.vercel.app/:path*"
+    }
   ]
 }
