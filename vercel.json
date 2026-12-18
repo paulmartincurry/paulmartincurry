@@ -13,6 +13,62 @@
   ],
   "rewrites": [
     {
+      "source": "/artchive/px/cma/:path*",
+      "destination": "https://openaccess-cdn.clevelandart.org/:path*"
+    },
+    {
+      "source": "/artchive/px/met/:path*",
+      "destination": "https://images.metmuseum.org/:path*"
+    },
+    {
+      "source": "/artchive/px/smk/:path*",
+      "destination": "https://iip.smk.dk/:path*"
+    },
+    {
+      "source": "/artchive/px/smkapi/:path*",
+      "destination": "https://api.smk.dk/:path*"
+    },
+    {
+      "source": "/artchive/px/nasa/:path*",
+      "destination": "https://images-assets.nasa.gov/:path*"
+    },
+    {
+      "source": "/artchive/px/lacma/:path*",
+      "destination": "https://collections-images.lacma.org/:path*"
+    },
+    {
+      "source": "/artchive/px/nypl/:path*",
+      "destination": "https://images.nypl.org/:path*"
+    },
+    {
+      "source": "/artchive/px/ia/:path*",
+      "destination": "https://archive.org/:path*"
+    },
+    {
+      "source": "/artchive/px/loc/:path*",
+      "destination": "https://cdn.loc.gov/:path*"
+    },
+    {
+      "source": "/artchive/px/npm/:path*",
+      "destination": "https://iiifod.npm.gov.tw/:path*"
+    },
+    {
+      "source": "/artchive/px/fng/:path*",
+      "destination": "https://kokoelma.kansallisgalleria.fi/:path*"
+    },
+    {
+      "source": "/artchive/px/walters/:path*",
+      "destination": "https://art.thewalters.org/:path*"
+    },
+    {
+      "source": "/artchive/px/sng/:path*",
+      "destination": "https://img.webumenia.sk/:path*"
+    },
+    {
+      "source": "/artchive/px/dcm/:path*",
+      "destination": "https://resources.digicult-museen.net/:path*"
+    },
+    {
       "source": "/artchive/",
       "destination": "https://paulmartincurry.github.io/artchive/"
     },
@@ -27,6 +83,29 @@
     {
       "source": "/pocketpoets/:path*",
       "destination": "https://pocketpoets.vercel.app/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/artchive/px/:path*",
+      "headers": [
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "1"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "max-age=2592000"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        },
+        {
+          "key": "Vercel-Cache-Tag",
+          "value": "artchive-px"
+        }
+      ]
     }
   ]
 }
