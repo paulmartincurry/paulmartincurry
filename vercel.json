@@ -17,6 +17,18 @@
       "destination": "https://paulmartincurry.github.io/artchive/"
     },
     {
+      "source": "/artchive/img/cle/:path*",
+      "destination": "https://openaccess-cdn.clevelandart.org/:path*"
+    },
+    {
+      "source": "/artchive/img/met/:path*",
+      "destination": "https://images.metmuseum.org/:path*"
+    },
+    {
+      "source": "/artchive/img/fng/:path*",
+      "destination": "https://kokoelma.kansallisgalleria.fi/:path*"
+    },
+    {
       "source": "/artchive/:path*",
       "destination": "https://paulmartincurry.github.io/artchive/:path*"
     },
