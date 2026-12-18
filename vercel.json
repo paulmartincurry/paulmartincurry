@@ -25,24 +25,8 @@
       "destination": "https://images.metmuseum.org/:path*"
     },
     {
-      "source": "/artchive/img/smk/:path*",
-      "destination": "https://iip.smk.dk/:path*"
-    },
-    {
-      "source": "/artchive/img/smkapi/:path*",
-      "destination": "https://api.smk.dk/:path*"
-    },
-    {
-      "source": "/artchive/img/npm/:path*",
-      "destination": "https://iiifod.npm.gov.tw/:path*"
-    },
-    {
       "source": "/artchive/img/fng/:path*",
       "destination": "https://kokoelma.kansallisgalleria.fi/:path*"
-    },
-    {
-      "source": "/artchive/img/loc/:path*",
-      "destination": "https://cdn.loc.gov/:path*"
     },
     {
       "source": "/artchive/:path*",
