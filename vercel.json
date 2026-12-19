@@ -2,7 +2,12 @@
   "redirects": [
     {
       "source": "/artchive",
-      "destination": "/artchive/",
+      "destination": "https://openartchive.com/",
+      "permanent": true
+    },
+    {
+      "source": "/artchive/:path*",
+      "destination": "https://openartchive.com/:path*",
       "permanent": true
     },
     {
@@ -12,38 +17,6 @@
     }
   ],
   "rewrites": [
-    {
-      "source": "/artchive/",
-      "destination": "https://paulmartincurry.github.io/artchive/"
-    },
-    {
-      "source": "/artchive/img/cle/:path*",
-      "destination": "https://openaccess-cdn.clevelandart.org/:path*"
-    },
-    {
-      "source": "/artchive/img/met/:path*",
-      "destination": "https://images.metmuseum.org/:path*"
-    },
-    {
-      "source": "/artchive/img/fng/:path*",
-      "destination": "https://kokoelma.kansallisgalleria.fi/:path*"
-    },
-    {
-      "source": "/artchive/img/nasa/:path*",
-      "destination": "https://images-assets.nasa.gov/:path*"
-    },
-    {
-      "source": "/artchive/img/lacma/:path*",
-      "destination": "https://collections-images.lacma.org/:path*"
-    },
-    {
-      "source": "/artchive/img/dcm/:path*",
-      "destination": "https://resources.digicult-museen.net/:path*"
-    },
-    {
-      "source": "/artchive/:path*",
-      "destination": "https://paulmartincurry.github.io/artchive/:path*"
-    },
     {
       "source": "/pocketpoets/",
       "destination": "https://pocketpoets.vercel.app/"
