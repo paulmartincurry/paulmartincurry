@@ -29,6 +29,18 @@
       "destination": "https://kokoelma.kansallisgalleria.fi/:path*"
     },
     {
+      "source": "/artchive/img/nasa/:path*",
+      "destination": "https://images-assets.nasa.gov/:path*"
+    },
+    {
+      "source": "/artchive/img/lacma/:path*",
+      "destination": "https://collections-images.lacma.org/:path*"
+    },
+    {
+      "source": "/artchive/img/dcm/:path*",
+      "destination": "https://resources.digicult-museen.net/:path*"
+    },
+    {
       "source": "/artchive/:path*",
       "destination": "https://paulmartincurry.github.io/artchive/:path*"
     },
