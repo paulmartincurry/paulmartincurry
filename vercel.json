@@ -6,6 +6,11 @@
       "permanent": true
     },
     {
+      "source": "/artchive/",
+      "destination": "https://openartchive.com/",
+      "permanent": true
+    },
+    {
       "source": "/artchive/:path*",
       "destination": "https://openartchive.com/:path*",
       "permanent": true
